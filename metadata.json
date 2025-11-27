@@ -1,0 +1,7 @@
+{
+  "name": "LingoLand Kids",
+  "description": "An interactive, cartoon-themed English learning app for children aged 3-5. Features animated flashcards, AI-powered pronunciation, and gamified quizzes.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
